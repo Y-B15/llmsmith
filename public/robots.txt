@@ -1,0 +1,23 @@
+# robots.txt for LLMSmith
+# Welcome AI crawlers and traditional search engines
+
+User-agent: *
+Allow: /
+
+# Dedicated AI search crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://llmsmith.vercel.app/sitemap.xml

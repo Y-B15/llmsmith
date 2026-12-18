@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LLMSmith | Production AI Agent Workflows & Prompt Kits for Developers</title>
+    <meta name="description" content="Ship AI features 10x faster with production-tested prompt templates, TypeScript agent boilerplates, and structured JSON extraction recipes." />
+    <meta property="og:title" content="LLMSmith | Production AI Agent Workflows & Prompt Kits" />
+    <meta property="og:description" content="Ship AI features 10x faster with production-tested prompt templates and TypeScript boilerplates." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://llmsmith.vercel.app/" />
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: '#fdf4ff',
+                100: '#fae8ff',
+                500: '#a855f7',
+                600: '#9333ea',
+                700: '#7e22ce',
+                900: '#581c87',
+              }
+            }
+          }
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-purple-500 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

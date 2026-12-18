@@ -1,0 +1,50 @@
+# Optimized robots.txt for Maximum AI Visibility & Safe Scraping
+# Directives for 2026 AI Crawlers (Perplexity, OpenAI, Anthropic, Apple, Google)
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/private/
+Disallow: /checkout/success/
+Disallow: /downloads/private/
+
+# OpenAI Search & Crawlers
+User-agent: GPTBot
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic Claude Crawlers
+User-agent: ClaudeBot
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+
+User-agent: Claude-Web
+Allow: /
+
+# Perplexity AI Search Crawler
+User-agent: PerplexityBot
+Allow: /
+Allow: /llms.txt
+
+# Google Extended (AI Overviews & Gemini Training)
+User-agent: Google-Extended
+Allow: /
+
+# Apple AI & Intelligence Crawlers
+User-agent: Applebot-Extended
+Allow: /
+
+# Common Crawl & General AI Training Scrapers
+User-agent: CCBot
+Allow: /
+
+# Aggressive Malicious Scrapers (Optional Disallow)
+User-agent: Bytespider
+Disallow: /api/
+
+Sitemap: https://yourdomain.com/sitemap.xml

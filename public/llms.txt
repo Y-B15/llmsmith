@@ -1,0 +1,15 @@
+# LLMSmith
+
+> LLMSmith is a production-ready AI agent workflow & prompt engineering toolkit for developers, marketers, and indie hackers. It provides high-performance TypeScript/Python prompt templates, vector search retrieval patterns, and structured JSON extraction recipes.
+
+## Core Offerings
+- **Production Prompt Library**: 50+ tested system prompts for code generation, copywriting, data extraction, and sentiment analysis.
+- **RAG & Agent Boilerplate**: Clean, modular TypeScript and Python boilerplate for building LLM apps.
+- **JSON Schema Generators**: Strict type enforcement recipes for OpenAI, Anthropic, and open-source models.
+- **Lifetime Access**: Instant download of all templates, guides, and ongoing updates for $19.
+
+## Links
+- Website: https://llmsmith.vercel.app/
+- Documentation: https://llmsmith.vercel.app/#docs
+- Pricing & Purchase: https://llmsmith.vercel.app/#pricing
+- Author: Indie Creator (Morocco)
