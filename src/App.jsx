@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ArrowUpRight, Globe, Layers, Mail, Play, ShieldCheck, Sparkles, Target, Zap } from 'lucide-react'
+import { ArrowUpRight, Globe, Layers, Mail, Play, ShieldCheck, Sparkles, Target } from 'lucide-react'
 
 const PURCHASE_URL = 'https://gumroad.com/l/llmsmith-aeo-pro-founder-kit'
 
@@ -60,8 +60,8 @@ export default function App() {
               </span>
               AI-native · No build step required
             </div>
-            <h1 className="text-5xl md:text-7xl font-bold tracking-tight text-white mb-6 leading-tight">
-              Ship AI features <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-pink-500 to-fuchsia-500">10× faster</span>
+            <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
+              Ship AI features <span className="text-white font-medium">10× faster</span>
             </h1>
             <p className="text-lg text-slate-400 mb-10 max-w-2xl mx-auto leading-relaxed">
               Production-tested prompt templates, structured JSON extraction recipes, and <span className="text-white font-medium">`llms.txt`</span> boilerplates that make ChatGPT, Claude, Perplexity, and AI search engines actually cite your product.
